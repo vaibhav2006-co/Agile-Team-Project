@@ -1,45 +1,16 @@
-# Agile-Team-Project
-Mini project for Agile practical
+# Neon Run
 
-## Project Title
-College Management System
+A frontend-only, top-down open-city arcade game set in a fictional neon-soaked coastal city. Walk the streets, borrow a ride, and collect all five drops for a cash bonus.
 
-## Project Description
-This project is developed as part of the Agile Software Development
-Practical.
-It aims to manage student registration, attendance and examination records.
+## Play
 
-## Project Objectives
-- Maintain student information
-- Manage student attendance
-- Manage examination records
-- Improve college administration
+Open `index.html` in a modern browser. No install, server, or backend is required.
 
-- ## Team Members
-1. Student Name 1 - Scrum Master
-2. Student Name 2 - Product Owner
-3. Student Name 3 - Developer
-4. Student Name 4 - UI/UX Designer
-5. Student Name 5 - Tester
+- **WASD / arrow keys** — walk or drive
+- **E** — enter or exit a nearby car
+- **Shift** — sprint on foot
+- **Space** — handbrake while driving
+- **M** — change the in-game radio station
+- **P / Esc** — pause
 
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- Python
-- MySQL
-
-## Modules
-1. Student Registration
-2. Attendance Management
-3. Examination Management
-4. User Login
-
-## Branching Strategy
-- main: Stable project code
-- feature-login: Login module
-- feature-dashboard: Dashboard module
-- feature-api: API development
-## Project Status
-Initial project setup completed.
+Built with HTML, CSS, Canvas, and plain JavaScript.
