@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101016">
+    <meta name="description" content="Neon Run is a free-roaming, top-down city game. Explore the coast, find the drops, and make your own night.">
+    <title>Neon Run — Neon Coast</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" aria-label="Neon Run top-down city game"></canvas>
+
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Neon Run home">
+          <span class="brand-mark">N<span>R</span></span>
+          <span class="brand-name">NEON <b>RUN</b><small>NEON COAST · 1986</small></span>
+        </a>
+        <div class="topbar-right">
+          <span class="live-dot"></span>
+          <span class="live-label">CITY IS YOURS</span>
+          <button class="icon-button" id="sound-button" aria-label="Change radio station" title="Change radio station">♫</button>
+          <button class="icon-button" id="pause-button" aria-label="Pause game" title="Pause game">Ⅱ</button>
+        </div>
+      </header>
+
+      <section class="mission-card" aria-live="polite">
+        <div class="card-eyebrow"><span class="eyebrow-line"></span> TONIGHT'S PLAN</div>
+        <h1 id="mission-title">A little <em>side hustle.</em></h1>
+        <p id="mission-copy">Pick up the drops around the city. No rush — it's a beautiful night.</p>
+        <div class="mission-progress">
+          <div class="progress-label"><span>DROP LOCATIONS</span><strong id="drop-count">00 <small>/ 05</small></strong></div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+        <div class="mission-reward"><span class="reward-icon">✳</span><span>COMPLETION BONUS</span><strong>$2,500</strong></div>
+      </section>
+
+      <section class="map-card" aria-label="City map">
+        <div class="map-heading"><span>YOUR NEIGHBORHOOD</span><span class="map-live"><i></i> LIVE</span></div>
+        <canvas id="minimap" width="180" height="132" aria-label="Minimap showing your position and drop locations"></canvas>
+        <div class="map-coordinates"><span>NEON COAST, FL</span><span id="district-label">SOUTH SHORE</span></div>
+      </section>
+
+      <div class="cash-card"><span class="cash-label">CASH ON HAND</span><strong id="cash-value">$ 1,250</strong><span class="cash-change" id="cash-change">+ $0 tonight</span></div>
+
+      <section class="radio-card" aria-label="Now playing">
+        <div class="radio-disc"><span>NR</span></div>
+        <div class="radio-info"><span class="radio-station">WVCI · 98.3 FM</span><strong id="track-title">MIDNIGHT CRUISIN'</strong><span id="track-artist">THE NEON COAST</span></div>
+        <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </section>
+
+      <div class="location-tag"><span class="location-crosshair">⌖</span><div><span id="location-name">SOUTH SHORE</span><small>NEON COAST, FLORIDA</small></div></div>
+
+      <div class="toast" id="toast" role="status"></div>
+      <div class="center-message" id="center-message" aria-live="polite"></div>
+
+      <section class="start-screen" id="start-screen">
+        <div class="start-backdrop"></div>
+        <div class="start-content">
+          <div class="start-kicker"><span></span> NEON COAST, FLORIDA — SUMMER '86</div>
+          <div class="start-title">NEON<br><i>RUN</i></div>
+          <p>One city. A thousand stories.<br>Tonight, yours starts at the coast.</p>
+          <button class="start-button" id="start-button">HIT THE STREETS <span>↗</span></button>
+          <div class="start-footnote">A FREE-ROAMING CITY STORY <span>·</span> NO WRONG TURNS</div>
+        </div>
+        <div class="start-side-note">SOUTH SHORE <span>25°46' N — 80°08' W</span></div>
+      </section>
+
+      <footer class="controls-bar">
+        <div class="control-group"><span class="keycap">W</span><span class="keycap-row"><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span></span><span class="control-label">MOVE</span></div>
+        <span class="control-divider"></span>
+        <div class="control-item"><span class="keycap wide">E</span><span class="control-label">ENTER / EXIT</span></div>
+        <span class="control-divider"></span>
+        <div class="control-item"><span class="keycap wide">SHIFT</span><span class="control-label">SPRINT</span></div>
+        <span class="control-divider"></span>
+        <div class="control-item"><span class="keycap wide">SPACE</span><span class="control-label">HANDBRAKE</span></div>
+        <span class="controls-hint">GO WHERE THE NIGHT TAKES YOU <span>↗</span></span>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
